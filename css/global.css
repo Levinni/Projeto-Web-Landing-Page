@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+    font-family: "Montserrat";
+    width: 100%;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+* {
+    box-sizing: border-box;
+}
